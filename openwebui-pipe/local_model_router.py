@@ -1,5 +1,5 @@
 """
-title: Gracelands Assistant
+title: Local Model Router
 author: Aaron Pickering
 description: Orchestrator that routes to Vision, Reasoning/Coding, or General models, each pinned to its own GPU
 version: 2.1.0
