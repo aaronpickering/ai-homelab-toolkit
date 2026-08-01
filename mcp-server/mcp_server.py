@@ -6,7 +6,10 @@ from mcp.server.fastmcp import FastMCP
 
 load_dotenv()
 
-mcp = FastMCP("Z840-AI-Control-Plane", host="0.0.0.0", port=9200)
+MCP_SERVER_NAME = os.getenv("MCP_SERVER_NAME", "AI-Control-Plane")
+MCP_SERVER_PORT = int(os.getenv("MCP_SERVER_PORT", "9200"))
+
+mcp = FastMCP(MCP_SERVER_NAME, host="0.0.0.0", port=MCP_SERVER_PORT)
 
 LLAMACTL_BASE_URL = os.getenv("LLAMACTL_BASE_URL", "http://localhost:8081")
 LLAMACTL_MGMT_KEY = os.getenv("LLAMACTL_MGMT_KEY")
